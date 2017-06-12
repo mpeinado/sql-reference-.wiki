@@ -51,4 +51,4 @@ Increments @@TRANCOUNT by 1
 	`'Apple'`
 `)`
 
-`SELECT * `
+`SELECT * FROM @Fruits `
