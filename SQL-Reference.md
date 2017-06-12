@@ -32,4 +32,23 @@ Increments @@TRANCOUNT by 1
 `END`
 
 
+## Temporary Tables in SQL Server 
 
+`DECLARE @Fruits table`
+`(`
+	`FruitID Int, `
+	`Name VARCHAR(40)`
+`)`
+
+`INSERT INTO @FRUITS`
+`(`
+	`FruitID,`
+	`Name`
+`)`
+`VALUES `
+`(`
+	`1,`
+	`'Apple'`
+`)`
+
+`SELECT * `
