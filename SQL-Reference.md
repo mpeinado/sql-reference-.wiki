@@ -52,3 +52,7 @@ Increments @@TRANCOUNT by 1
 `)`
 
 `SELECT * FROM @Fruits `
+
+
+## Table Information
+exec sp_help 'tableName'
